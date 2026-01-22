@@ -1,0 +1,36 @@
+h1{
+color: aqua;
+text-align: center;
+font-size: 40px;
+background-color: antiquewhite;
+line-height: 100px;
+text-shadow: 0 0 8px gray;
+font-weight: bolder;
+
+}
+
+h1:hover{
+background-color: blanchedalmond;
+color: darkgoldenrod;
+    
+}
+p{
+    font-style: italic;
+}
+img{
+width: 250px;
+height: 150px;
+border-radius: 10px;
+
+
+}
+
+a{
+    background-color: bisque;
+    margin-right: 20px;
+    padding: 10px;
+    text-decoration: none;
+border-radius: 10px;
+color: aquamarine;
+
+}

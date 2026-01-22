@@ -1,0 +1,81 @@
+h1{
+text-align: center;
+color: aqua;
+font-size: 40px;
+
+}
+
+
+#Shipping{
+text-decoration: underline;
+color: aquamarine;
+}
+
+
+.para{
+
+font-weight: bold;
+font-style: italic;
+
+}
+
+
+#Membership{
+
+background-color: bisque;
+margin: 60px;
+padding: 30px;
+border-radius: 10px;
+color: brown;
+
+
+}
+
+#Membership h3{
+
+text-align: center;
+font-size: medium;
+
+
+}
+
+#Membership:hover{
+background-color: brown;
+color: aquamarine;
+
+}
+
+
+
+#vip{
+display: flex;
+margin: 40px;
+gap: 20px;
+
+}
+
+#main{
+display: flex;
+
+}
+
+
+
+.Services{
+background-color: gray;
+margin-right: 20px;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 0 10px black;
+}
+
+
+
+
+
+
+
+
+
+
+
